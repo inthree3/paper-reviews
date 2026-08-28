@@ -1,4 +1,6 @@
-interest: human-like, scalable, generalizable, language-model, computational social science, etc.
+I had been thinking for a long time about what platform to use for writing paper reviews, or jotting down takeaways from videos, articles, workshops, and even conversations... and now I've decided to use GitHub for it. :)
+
+interest: **human representation with AI**, human-like, scalable, generalizable language-model, computational social science, etc.
 
 ---
 
